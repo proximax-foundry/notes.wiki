@@ -8,6 +8,5 @@
   <li><a href="https://github.com/proximax-foundry/notes/wiki/Configuring-Folders">Configuring Folders</a></li>
   <li><a href="https://github.com/proximax-foundry/notes/wiki/Changing-Themes">Changing Themes</a></li>
   <li><a href="https://github.com/proximax-foundry/notes/wiki/Network-Configuration">Network Configuration</a></li>
-  <li><a href="https://github.com/proximax-foundry/vault/wiki/Duplicating-a-Group">Duplicating a Group</a></li>
   <li><a href="https://github.com/proximax-foundry/notes/wiki/Changing-of-Nodes">Changing of Nodes</a></li>
 </ol>
