@@ -12,4 +12,11 @@ You can organize your notes by placing them in folders. To create a new folder, 
   <b><li> Cancel button</b> - On click will discard the changes then dismiss the pop-up</li>
 </ol>
 
+Custom Folders can be seen in Folder dropdown found just above the Notes list. If you wish to create a note on a specific folder, just open the chosen folder first then create and save the note.
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/56098414/67489361-07f3d300-f6a4-11e9-97c9-7e60de096bf0.png">
+<br><i>Folder dropdown</i>
+</p>
+
 
